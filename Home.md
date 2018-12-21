@@ -8,7 +8,8 @@ organized in the Criteo Paris Office. In its current form, it is aimed at french
 The program has been developed with Python 3.6 and requires a few additional libraries. For the most realistic experience, I advise installing the [Anaconda](https://www.anaconda.com/download/#download) Python distribution.
 You can use one of the following IDE :
 
-- Spyder, which comes free with most Python distribution, such as Anaconda
+- [Mu](https://codewith.mu/), "a simple Python editor for beginner programmers",
+- Spyder, which comes free with most Python distribution, such as Anaconda,
 - [PyCharm](https://www.jetbrains.com/pycharm/download/download-thanks.html?platform=windows&code=PCC), which has a free "community edition", a professional IDE with many useful features. PyCharm works on Windows, Linux and MacOS.
 
 
