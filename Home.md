@@ -5,6 +5,8 @@ organized in the Criteo Paris Office. In its current form, it is aimed at french
 
 ## Setup
 
+For Windows users, there is an installer (see below).
+
 The program has been developed with Python 3.6 and requires a few additional libraries. For the most realistic experience, I advise installing the [Anaconda](https://www.anaconda.com/download/#download) Python distribution.
 You can use one of the following IDE :
 
@@ -15,10 +17,11 @@ You can use one of the following IDE :
 
 ### Windows
 
-*The easy way*
-Download and install [crazy_filters_installer_win.exe](https://criteois-my.sharepoint.com/:u:/g/personal/am_tousch_criteo_com/EUsAcd_YBJBLqw6NlvufM_cBWB3csY57UwqXVhOJ4O4o5g?e=SdzrPJ)
+#### The easy way
 
-*The hard way*
+Download and install [crazy_filters_installer_win.exe](https://criteois-my.sharepoint.com/:u:/g/personal/am_tousch_criteo_com/EUsAcd_YBJBLqw6NlvufM_cBWB3csY57UwqXVhOJ4O4o5g?e=SdzrPJ). This installs a WinPython distribution with the necessary packages, and the Mu editor.
+
+#### The hard way
 
 Start "Anaconda command line", and run the following commands :
 
