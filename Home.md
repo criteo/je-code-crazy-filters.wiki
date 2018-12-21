@@ -15,6 +15,11 @@ You can use one of the following IDE :
 
 ### Windows
 
+*The easy way*
+Download and install [crazy_filters_installer_win.exe](https://criteois-my.sharepoint.com/:u:/g/personal/am_tousch_criteo_com/EUsAcd_YBJBLqw6NlvufM_cBWB3csY57UwqXVhOJ4O4o5g?e=SdzrPJ)
+
+*The hard way*
+
 Start "Anaconda command line", and run the following commands :
 
     $ python -m pip install --upgrade pip wheel setuptools
