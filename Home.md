@@ -59,3 +59,8 @@ It is recommended to create a virtual conda environment with the given requireme
     $ source activate jecode
 
 And again, the development version of `Kivy` may allow fixing errors (eg if camera doesn't work).
+
+
+### Troubleshooting
+
+The camera may not work correctly with some recent versions of Opencv. If you have a blank square or a very, very slow moving image, you can try reverting back to `opencv-python 3.4.0.12` with `pip install opencv-python==3.4.0.12`. This version only works with Python 3.6 though, not Python 3.7.
