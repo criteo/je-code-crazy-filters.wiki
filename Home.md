@@ -43,6 +43,7 @@ You can install `Kivy` with `Homebrew` and `pip` like this. First install depend
 Then install `Cython` and `Kivy` using `pip` :
 
     $ pip install Cython==0.26.1
+    $ pip install opencv-python
     $ pip install kivy
 
 You may have to install the development version of `Kivy`, replace the second line by this one if you run into errors:
