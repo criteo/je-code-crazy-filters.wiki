@@ -19,7 +19,7 @@ You can use one of the following IDE :
 
 #### The easy way
 
-Download and install [crazy_filters_installer_win.exe](https://criteois-my.sharepoint.com/:u:/g/personal/am_tousch_criteo_com/EUsAcd_YBJBLqw6NlvufM_cBWB3csY57UwqXVhOJ4O4o5g?e=SdzrPJ). This installs a WinPython distribution with the necessary packages, and the Mu editor.
+Download and install crazy_filters_installer_win.exe from the [release page](https://github.com/criteo/je-code-crazy-filters/releases). This installs a WinPython distribution with the necessary packages, and the Mu editor.
 
 #### The hard way
 
